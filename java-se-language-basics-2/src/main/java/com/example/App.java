@@ -1,6 +1,10 @@
 void main() {
 	IO.println("Hola mundo!!!");
 	
+	int x =3;
+	double y = 3.4;
+	String nombre = "Mario";
+	
 	var persona1 = new Persona();
 	
 	persona1.setNombre("Susana");
@@ -11,4 +15,8 @@ void main() {
 	
 	boolean cmpPersona = persona1.equals(persona2);
 	
+	if (cmpPersona)
+		IO.println("El contenido de persona1 y persona2 es el mismo");
+	else 
+		IO.println("El contenido es diferente");
 }
