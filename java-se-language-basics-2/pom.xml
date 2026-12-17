@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>com.example</groupId>
-  <artifactId>java-se-language-basics-2</artifactId>
+  <artifactId>com.example.app</artifactId>
   <version>0.0.1-SNAPSHOT</version>
 
   <name>java-se-language-basics-2</name>
